@@ -1,3 +1,5 @@
+![Review Budget ML. The paired 95% interval for Tiny BERT’s gain was −4 to +8 positives per 100 reviews. The decision was to keep TF-IDF.](.github/assets/banner.svg)
+
 # Review Budget ML
 
 [![CI](https://github.com/EssenceSentry/review-budget-ml/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/EssenceSentry/review-budget-ml/actions/workflows/ci.yml)

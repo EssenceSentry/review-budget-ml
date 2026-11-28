@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Review Budget ML</title>
+  <desc id="desc">At a budget of 100 reviews, Tiny BERT found 97 labeled positives and TF-IDF found 96. The paired 95% interval for additional positives was minus four to plus eight. The release rule required a lower bound of plus two, so TF-IDF was retained.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f5f7fd"/>
+      <stop offset="1" stop-color="#e7edf9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="16" fill="url(#paper)"/>
+  <path d="M55 61h31" stroke="#3450a1" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="67" font-size="16" font-weight="700" letter-spacing="2" fill="#455783">CIVIL COMMENTS HOLDOUT</text>
+    <text x="52" y="157" font-size="64" font-weight="700" letter-spacing="-2.4" fill="#172640">Review Budget ML</text>
+    <text x="56" y="216" font-size="31" letter-spacing="-.55" fill="#293b60">Two classifiers. One queue of 100.</text>
+    <path d="M56 273h490" stroke="#bac7e0"/>
+    <text x="56" y="308" font-size="20" fill="#34476e"><tspan font-weight="700">Decision</tspan><tspan dx="12">Keep TF-IDF</tspan></text>
+    <rect x="612" y="32" width="550" height="296" rx="12" fill="#fff" stroke="#cbd4e7"/>
+    <text x="656" y="82" font-size="25" font-weight="700" fill="#172640">Extra positives per 100 reviews</text>
+    <text x="656" y="111" font-size="18" fill="#455783">Tiny BERT minus TF-IDF · Paired 95% interval</text>
+
+    <path d="M665 229H1111" stroke="#aab6ce"/>
+    <path d="M696 168v61 M824 168v61 M952 168v61 M1080 168v61" stroke="#e1e7f1"/>
+    <path d="M824 159v71" stroke="#8c9ab7"/>
+    <path d="M888 150v80" stroke="#9a4a23" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M696 195h384" stroke="#3450a1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M696 186v18 M1080 186v18" stroke="#3450a1" stroke-width="2.5"/>
+    <circle cx="856" cy="195" r="8" fill="#3450a1" stroke="#fff" stroke-width="2.5"/>
+    <text x="856" y="175" text-anchor="middle" font-size="19" font-weight="700" fill="#263e78">+1</text>
+    <g text-anchor="middle" font-size="16" fill="#455783">
+      <text x="696" y="253">−4</text>
+      <text x="824" y="253">0</text>
+      <text x="952" y="253">+4</text>
+      <text x="1080" y="253">+8</text>
+    </g>
+    <path d="M657 287h25" stroke="#9a4a23" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="693" y="293" font-size="18" fill="#743615">Required lower bound +2</text>
+  </g>
+</svg>
