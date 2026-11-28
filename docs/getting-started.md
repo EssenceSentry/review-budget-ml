@@ -1,9 +1,9 @@
 # Getting started
 
-Run from a clone with Python 3.12 and uv.
+Run from a clone with Python 3.12 or newer and uv.
 
 ```sh
-uv sync --locked --python 3.12 --extra experiment
+uv sync --locked --extra experiment
 uv run --no-sync python experiments/prepare.py
 uv run --no-sync python experiments/run.py train
 uv run --no-sync python experiments/run.py evaluate
