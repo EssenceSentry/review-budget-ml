@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import platform
 import zipfile
+from importlib.metadata import version
 from pathlib import Path
 from typing import Any
 
@@ -184,6 +185,13 @@ def evaluate(splits: Path, models: Path, output: Path) -> None:
             "threads": THREADS,
         },
         "populations": {},
+        "software": {
+            "python": platform.python_version(),
+            **{
+                name: version(name)
+                for name in ("numpy", "scikit-learn", "torch", "transformers")
+            },
+        },
     }
     scorers = {name: build_scorer(name, models) for name in MODELS}
     for split in ("development", "holdout"):

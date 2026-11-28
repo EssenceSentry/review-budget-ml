@@ -11,7 +11,7 @@ Comments data. The queue ranks comments for review against crowd labels.
 | Labeled positives in 25 reviews | 25 | 25 |
 | **Labeled positives in 100 reviews** | **96** | **97** |
 | Labeled positives in 250 reviews | 211 | 223 |
-| CPU p95 per warmed 32-comment batch | 1.3 ms | 6.6 ms |
+| CPU p95 per warmed 32-comment batch | 1.3 ms | 6.4 ms |
 
 **Decision.** Keep TF-IDF for the 100-comment queue. Tiny BERT recovered one
 more labeled positive in the later holdout, with a paired 95% article

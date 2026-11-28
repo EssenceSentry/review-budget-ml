@@ -31,8 +31,8 @@ for all declared slices.
 ## Operating tradeoff
 
 On a four-thread Apple Silicon CPU, the p50 and p95 for warmed TF-IDF batches of
-32 were 0.97 and 1.29 milliseconds. Tiny BERT measured 6.03 and 6.57 milliseconds.
-These measurements include text preprocessing and prediction. That is about 5.1
+32 were 1.00 and 1.31 milliseconds. Tiny BERT measured 5.98 and 6.36 milliseconds.
+These measurements include text preprocessing and prediction. That is about 4.8
 times the p95 batch compute time for Tiny BERT in this replay. Machine pricing,
 deployment overhead, cold starts, and reviewer time need separate measurements.
 
