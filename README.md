@@ -26,12 +26,11 @@ operating point prospectively.
 
 ## Compare the queues in a browser
 
-Download the [holdout package](evidence/civil-comments-holdout.silab), then open
-[Semantic Instruments](https://essencesentry.github.io/semantic-instruments/#rank).
-Use **Data laboratory → Load your dataset** to import the file. Compare
-**TF-IDF baseline** and **Tiny BERT** at 100 reviews. The package includes both
-scores, reference labels, article identifiers, and comment lengths. The browser
-reads it locally and the package contains no comment text.
+**[Open the holdout in Semantic Instruments](https://essencesentry.github.io/semantic-instruments/?dataset=https%3A%2F%2Fessencesentry.github.io%2Freview-budget-ml%2Fholdout%2Fmanifest.json#rank)**
+and compare **TF-IDF baseline** with **Tiny BERT** at 100 reviews. The
+[downloadable package](https://github.com/EssenceSentry/review-budget-ml/raw/refs/heads/main/evidence/civil-comments-holdout.silab)
+also works via **Data laboratory → Load your dataset**. It contains both
+scores, reference labels, article identifiers, and comment lengths.
 
 ## Reproduce
 
