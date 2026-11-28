@@ -1,0 +1,179 @@
+{
+  "split_protocol": {
+    "source": "https://huggingface.co/datasets/shuttie/jigsaw-unintended-bias/resolve/9beb047ad342ac2c3ac209d2d74e0b7c833fe294/data/train.csv.gz",
+    "sha256": "82d217ec5c09cf25703fec20726e40def415367f37a8ea097976dacbd6a11260",
+    "article_groups_crossing_boundaries": 117,
+    "duplicates_removed": 412,
+    "splits": {
+      "train": {
+        "comments": 38836,
+        "articles": 2531,
+        "positives": 2781,
+        "from": "2016-01-14",
+        "through": "2017-06-30"
+      },
+      "development": {
+        "comments": 9217,
+        "articles": 691,
+        "positives": 840,
+        "from": "2017-07-01",
+        "through": "2017-08-31"
+      },
+      "holdout": {
+        "comments": 14541,
+        "articles": 887,
+        "positives": 1204,
+        "from": "2017-09-01",
+        "through": "2017-11-11"
+      }
+    }
+  },
+  "host": {
+    "machine": "arm64",
+    "platform": "Darwin",
+    "threads": 4
+  },
+  "populations": {
+    "development": {
+      "positives_at_budget": {
+        "25": {
+          "tfidf": 24,
+          "tiny_bert": 25
+        },
+        "100": {
+          "tfidf": 94,
+          "tiny_bert": 97
+        },
+        "250": {
+          "tfidf": 200,
+          "tiny_bert": 221
+        }
+      },
+      "timing": {
+        "tfidf": {
+          "p50_ms": 0.9270210284739733,
+          "p95_ms": 1.229999412316829
+        },
+        "tiny_bert": {
+          "p50_ms": 5.924854485783726,
+          "p95_ms": 6.394527270458639
+        }
+      }
+    },
+    "holdout": {
+      "positives_at_budget": {
+        "25": {
+          "tfidf": 25,
+          "tiny_bert": 25
+        },
+        "100": {
+          "tfidf": 96,
+          "tiny_bert": 97
+        },
+        "250": {
+          "tfidf": 211,
+          "tiny_bert": 223
+        }
+      },
+      "timing": {
+        "tfidf": {
+          "p50_ms": 0.9667709819041193,
+          "p95_ms": 1.29410385270603
+        },
+        "tiny_bert": {
+          "p50_ms": 6.02910399902612,
+          "p95_ms": 6.567364220973104
+        }
+      }
+    }
+  },
+  "paired_interval_at_100": {
+    "lower": -4.0,
+    "upper": 8.0,
+    "replicates": 1000
+  },
+  "holdout_slices_at_100": {
+    "up to 20 words": {
+      "tfidf": {
+        "eligible": 4621,
+        "positives": 386,
+        "selected": 62,
+        "false_positives": 2,
+        "missed_positives": 326
+      },
+      "tiny_bert": {
+        "eligible": 4621,
+        "positives": 386,
+        "selected": 54,
+        "false_positives": 0,
+        "missed_positives": 332
+      }
+    },
+    "21 to 80 words": {
+      "tfidf": {
+        "eligible": 6967,
+        "positives": 611,
+        "selected": 28,
+        "false_positives": 2,
+        "missed_positives": 585
+      },
+      "tiny_bert": {
+        "eligible": 6967,
+        "positives": 611,
+        "selected": 40,
+        "false_positives": 2,
+        "missed_positives": 573
+      }
+    },
+    "above 80 words": {
+      "tfidf": {
+        "eligible": 2953,
+        "positives": 207,
+        "selected": 10,
+        "false_positives": 0,
+        "missed_positives": 197
+      },
+      "tiny_bert": {
+        "eligible": 2953,
+        "positives": 207,
+        "selected": 6,
+        "false_positives": 1,
+        "missed_positives": 202
+      }
+    },
+    "rating 0.25 to below 0.75": {
+      "tfidf": {
+        "eligible": 1939,
+        "positives": 894,
+        "selected": 35,
+        "false_positives": 2,
+        "missed_positives": 861
+      },
+      "tiny_bert": {
+        "eligible": 1939,
+        "positives": 894,
+        "selected": 28,
+        "false_positives": 2,
+        "missed_positives": 868
+      }
+    },
+    "rating below 0.25 or at least 0.75": {
+      "tfidf": {
+        "eligible": 12602,
+        "positives": 310,
+        "selected": 65,
+        "false_positives": 2,
+        "missed_positives": 247
+      },
+      "tiny_bert": {
+        "eligible": 12602,
+        "positives": 310,
+        "selected": 72,
+        "false_positives": 1,
+        "missed_positives": 239
+      }
+    }
+  },
+  "unique_overlap_at_100": 50,
+  "recommendation": "retain TF-IDF"
+}

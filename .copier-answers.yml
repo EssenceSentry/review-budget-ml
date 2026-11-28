@@ -1,0 +1,17 @@
+# Written by Copier; `copier update` reads it to apply template changes.
+_commit: v0.1.0
+_src_path: /Users/agustinsellanes/Repos/lathe
+author_email: 49651745+EssenceSentry@users.noreply.github.com
+author_name: Agustín Sellanes
+description: Train and audit classifiers that rank comments for a finite human review
+    queue.
+distribution_name: review-budget-ml
+docs_site: true
+github_owner: EssenceSentry
+license: MIT
+package_name: review_budget_ml
+project_name: Review Budget ML
+python_min: '3.12'
+shape: cli
+versioning: release
+visibility: public
