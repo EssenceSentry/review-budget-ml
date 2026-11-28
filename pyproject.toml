@@ -32,7 +32,7 @@ experiment = [
     "numpy>=2,<3",
     "scikit-learn>=1.6,<2",
     "torch>=2.7,<3",
-    "transformers>=4.55,<5",
+    "transformers>=4.55,<6",
 ]
 
 [dependency-groups]
