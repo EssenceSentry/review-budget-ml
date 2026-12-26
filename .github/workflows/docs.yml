@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.14"
           enable-cache: false
@@ -34,7 +34,7 @@ jobs:
           uv run --no-sync python scripts/coverage_badge.py coverage.json docs/_build/html/coverage.json
       - name: Publish the recorded holdout for the ranking comparator
         run: python -m zipfile -e evidence/civil-comments-holdout.silab docs/_build/html/holdout
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: docs/_build/html
 
